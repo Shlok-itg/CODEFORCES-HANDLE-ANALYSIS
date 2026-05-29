@@ -30,12 +30,13 @@ This project bypasses standard vanity metrics and dives deep into user submissio
 5. Jupyter Notebook: For interactive, cell-by-cell data exploration.
 
 ## How to run locally
-1. Clone the repository:
-   bash: 1. git clone https://github.com/yourusername/CODEFORCES-HANDLE-ANALYSIS.git
-         2. cd codeforces-analyzer 
-2. Install the required libraries:
+1. Move to desired directory where you want to save the files. 
+2. Clone the repository:
+   bash: (1) git clone https://github.com/yourusername/CODEFORCES-HANDLE-ANALYSIS.git
+         (2) cd CODEFORCES-HANDLE-ANALYSIS.git 
+3. Install the required libraries:
     pip install pandas numpy matplotlib requests
-3. Launch jupyter notebook:
+4. Launch jupyter notebook:
     jupyter notebook source_code.ipynb
-4. Analyze any profile:
+5. Analyze any profile:
    Open the notebook, and run the notebook. Enter a valid Codeforces username when asked to enter, and click "Run All" to instantly generate a custom report!
